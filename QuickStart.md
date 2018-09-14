@@ -194,25 +194,65 @@ There are 3 types of command-line options:
   - Environment Options
 
 ---------------------
-### Docker Options
+**Docker Options**
 
- #### -e Set Environment Variable
-Sets the value of a (container) environment variable.  For example,
-
+<ul>
+<table width="100%" border=1>
+ <tr>
+  <td width="35%">&nbsp;<br><b>-e Set Environment Variable</b><br>&nbsp;</td>
+  <td width="65%">Sets the value of a (container) environment variable.</td>
+ </tr>
+ <tr>
+  <td colspan=2>
+  For example,  
+  <br>
+  <ul>
     -e LMSOPT_QUIET=1  
-  
- #### -v Volume mount-point
- Mounts an external (docker host) directory to an internal (container) directory.  Any changes to the internal directory are recorded in the external directory.  For example,  
+  </ul>  
+  </td>
+ </tr>
+</table>
+</ul>  
 
+<ul>
+<table width="100%" border=1>
+ <tr>
+  <td width="35%"><b>-v Volume mount-point</b></td>
+  <td width="65%">Mounts an external (docker host) directory to an internal (container) directory.  Any changes to the internal directory are recorded in the external directory.</td>
+ </tr>
+ <tr>
+  <td colspan=2>
+  For example,  
+  <br>
+  <ul>
     -v ${HOME}/tumblr/target:/tumblr-target
+  </ul>  
+  </td>
+ </tr>
+</table>
+</ul>
 
- #### --name Set container run-time name  
- Creates a name to reference the container by.  For example,  
+<ul>
+<table width="100%" border=1>
+ <tr>
+  <td width="35%">&nbsp;<br><b>--name Set container name</b><br>&nbsp;</td>
+  <td width="65%">Creates a name to reference the container by.</td>
+ </tr>
+ <tr>
+  <td colspan=2>
+  For example,  
+  <br>
+  <ul>
+    --name=tumblr   
+  </ul>  
+  </td>
+ </tr>
+</table>
+</ul>  
 
-    --name=tumblr  
+____
 
----------------------
-### Volume (Mount-Point) Options
+**Volume (Mount-Point) Options**
 
   #### /tumblr-lists  (required)  
 Maps the _internal_ **/tumblr-lists** path name to the _external_ (docker host) folder where catalog files, such as **sample** in the examples above, are located.  For example,  
