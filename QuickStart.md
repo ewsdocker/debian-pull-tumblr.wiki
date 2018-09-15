@@ -183,7 +183,7 @@ There are 3 types of command-line options:
 <table width="100%" border=1>
  <tr>
   <td width="30%">&nbsp;<br><b>-e Set Environment Variable</b><br>&nbsp;</td>
-  <td width="70%">Sets the value of a (container) environment variable.</td>
+  <td>Sets the value of a (container) environment variable.</td>
  </tr>
  <tr>
   <td colspan=2>
@@ -234,7 +234,7 @@ ____
 <table width="100%" border=1>
  <tr>
   <td width="30%">&nbsp;<br><b>/data</b><br>&nbsp;</td>
-  <td width="70%">Maps the _internal_ **/data** path name to an _external_ (docker host) folder.</td>
+  <td>Maps the _internal_ **/data** path name to an _external_ (docker host) folder.</td>
  </tr>
  <tr>
   <td colspan=2>
@@ -256,7 +256,7 @@ ____
 <table width="100%" border=1>
  <tr>
   <td width="30%">&nbsp;<br><b>TUMBLR_CAT</b> (optional)<br>&nbsp;</td>
-  <td width="70%">Set to the name of the **tumblr** blog or catalog to download.
+  <td>Set to the name of the **tumblr** blog or catalog to download.
   <br>**NOTE:** This setting will be ignored if a blog name or catalog is provided on the command line.</td>
  </tr>
  <tr>
@@ -273,7 +273,7 @@ ____
 
  <tr>
   <td width="30%">&nbsp;<br><b>LMSOPT_QUIET</b> (optional)<br>&nbsp;</td>
-  <td width="70%">Normally set to **0**.<br>Set this variable to **non-zero** to disable all **tumblr** console output (except for un-recoverable errors).</td>
+  <td>Normally set to **0**.<br>Set this variable to **non-zero** to disable all **tumblr** console output (except for un-recoverable errors).</td>
  </tr>
  <tr>
   <td colspan=2>
