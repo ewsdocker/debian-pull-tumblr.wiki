@@ -12,16 +12,16 @@ The _default_ values will install all directories and contents in the **docker h
 
 ____  
 
-**ewsdocker/debian-pull-tumblr:9.5.0**  
+**ewsdocker/debian-pull-tumblr:9.6.0**  
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-pull-tumblr-9.5.0:/root \
-               --name=debian-pull-tumblr-9.5.0 \
-           ewsdocker/debian-pull-tumblr:9.5.0 lms-setup  
+               -v ${HOME}/.config/docker/debian-pull-tumblr-9.6.0:/root \
+               --name=debian-pull-tumblr-9.6.0 \
+           ewsdocker/debian-pull-tumblr:9.6.0 lms-setup  
 
 ____  
   
@@ -64,7 +64,7 @@ Assuming the values shown above, the following table shows the mapping of the <i
   </tr>
   <tr>
    <td>/root<br>&nbsp;</td>
-   <td>~/.config/docker/debian-pull-tumblr-9.5.0 or<br>
+   <td>~/.config/docker/debian-pull-tumblr-9.6.0 or<br>
        ~/.config/docker/debian-pull-tumblr-latest
   </tr>
  </tbody>
@@ -88,7 +88,7 @@ The following table shows the setting of container value(s):
 
   <tr>
    <td>LMSBUILD_VERSION</td>
-   <td>Required if a re-tagged version is being installed<br><b><u>For Example</u>:</b><br>&nbsp;&nbsp;<b>docker tag ewsdocker/debian-pull-tumblr:9.5.0 ewsdocker/debian-pull-tumblr:latest</b>.<br>Set to the value of the new <b>docker tag</b><br>&nbsp;&nbsp;e.g. - <b>-e LMSBUILD_VERSION=latest</b>.</td>
+   <td>Required if a re-tagged version is being installed<br><b><u>For Example</u>:</b><br>&nbsp;&nbsp;<b>docker tag ewsdocker/debian-pull-tumblr:9.6.0 ewsdocker/debian-pull-tumblr:latest</b>.<br>Set to the value of the new <b>docker tag</b><br>&nbsp;&nbsp;e.g. - <b>-e LMSBUILD_VERSION=latest</b>.</td>
   </tr>
 
  </tbody>
@@ -109,15 +109,15 @@ ____
 
 **Execution scripts**  
 
-**ewsdocker/debian-pull-tumblr:9.5.0**
+**ewsdocker/debian-pull-tumblr:9.6.0**
   
     docker run --rm \
                -it \
                -v /etc/localtime:/etc/localtime:ro \
                -v ${HOME}/Pictures:/data \
-               -v ${HOME}/.config/docker/debian-pull-tumblr-9.5.0:/root \
-               --name=debian-pull-tumblr-9.5.0 \
-           ewsdocker/debian-pull-tumblr:9.5.0 lms-tumblr clipart-autumn  
+               -v ${HOME}/.config/docker/debian-pull-tumblr-9.6.0:/root \
+               --name=debian-pull-tumblr-9.6.0 \
+           ewsdocker/debian-pull-tumblr:9.6.0 lms-tumblr clipart-autumn  
 
 ____  
 

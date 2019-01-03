@@ -9,7 +9,7 @@ ____
 
 The following table shows the relationship between the tumblr **Docker Tag**, **GitHub Version**, **debian-base Version**, and **tumblr.sh Version**:  
 
-<table border=1>
+<table>
   <thead>
     <tr>
       <th>Docker Tag</th>
@@ -19,27 +19,34 @@ The following table shows the relationship between the tumblr **Docker Tag**, **
     </tr>
   </thead>
   <tbody>
-    <tr><th colspan=3>&nbsp;&nbsp;</th></tr>
+    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
     <tr>
       <th>latest</th>
-      <th>9.5.0</th>
-      <th>9.5.2</th>
-      <th>0.1.0</th>
+      <th>9.6.0</th>
+      <th>9.6.0</th>
+      <th>0.1.1</th>
     </tr>
+    <tr>
+      <th>9.6.0</th>
+      <th>9.6.0</th>
+      <th>9.6.0</th>
+      <th>0.1.1</th>
+    </tr>
+    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
     <tr>
       <th>edge</th>
       <th>9.5.1</th>
       <th>9.5.2</th>
       <th>0.1.0</th>
     </tr>
-    <tr><th colspan=3>&nbsp;&nbsp;</th></tr>
+    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
     <tr>
       <th>9.5.0</th>
       <th>9.5.0</th>
       <th>9.5.2</th>
       <th>0.1.0</th>
     </tr>
-    <tr><th colspan=3>&nbsp;</th></tr>
+    <tr><th colspan=4>&nbsp;</th></tr>
   </tbody>
 </table>  
 

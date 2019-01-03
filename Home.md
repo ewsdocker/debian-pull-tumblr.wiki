@@ -1,4 +1,4 @@
-### ewsdocker/debian-pull-tumblr:9.5.0
+### ewsdocker/debian-pull-tumblr:9.6.0
 
 **ewsdocker/debian-pull-tumblr** is a **Docker** container to download image galleries from **tumblr** blog site(s).  
   
@@ -22,7 +22,7 @@ ____
 **Current Release Versions.** 
  
 <ul>
-<table border=1>
+<table>
   <thead>
     <tr>
       <th>Docker Tag</th>
@@ -32,27 +32,27 @@ ____
     </tr>
   </thead>
   <tbody>
-    <tr><th colspan=3>&nbsp;&nbsp;</th></tr>
+    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
     <tr>
       <th>edge</th>
-      <th>9.5.1</th>
-      <th>9.5.2</th>
-      <th>0.1.0</th>
+      <th>9.6.1</th>
+      <th>9.6.0</th>
+      <th>0.1.1</th>
     </tr>
     <tr>
       <th>latest</th>
-      <th>9.5.0</th>
-      <th>9.5.2</th>
-      <th>0.1.0</th>
+      <th>9.6.0</th>
+      <th>9.6.0</th>
+      <th>0.1.1</th>
     </tr>
-    <tr><th colspan=3>&nbsp;&nbsp;</th></tr>
+    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
     <tr>
       <th>9.5.0</th>
       <th>9.5.0</th>
       <th>9.5.2</th>
       <th>0.1.0</th>
     </tr>
-    <tr><th colspan=3>&nbsp;</th></tr>
+    <tr><th colspan=4>&nbsp;</th></tr>
   </tbody>
 </table>  
 </ul>  
